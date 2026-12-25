@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: environs
-  version: "15.3.0"
+  version: "15.3.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: e58b0b6c3e3e181c9d2488f98cdc2e8533c94e9b92431e04efd7affc1ffee8b6
+  sha256: f2be70057153b43c488d572158f9389f883ff49614d98c734e5a9eb401980372
 
 build:
   number: 0
@@ -23,11 +23,9 @@ requirements:
     - pip
     - flit
   run:
-    - typing_extensions
     - python >=${{ python_min }}
     - marshmallow >=4.0.0
     - python-dotenv
-
 tests:
   - python:
       imports:
